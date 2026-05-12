@@ -1,4 +1,4 @@
 # Project101
-first project ever!!
+first personal project 
 
 # first commit
